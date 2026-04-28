@@ -1,0 +1,31 @@
+.container {
+  text-align: center;
+  width: 100%;
+}
+
+#dynamic-text {
+  display: block;
+  width: 100%;
+  line-height: 1.2;
+}
+
+#dynamic-text span {
+  display: block;
+  font-size: 3.5vw; /* Adjust this as per your need */
+  margin: 0;
+  padding: 0;
+}
+
+
+select {
+    text-align: center;
+}
+select::selection{
+    text-align: left;
+}
+
+@media (min-width: 480px) {
+#dynamic-text span {
+  font-size: 16px; /* Adjust this as per your need */
+}
+}

@@ -1,0 +1,215 @@
+* {
+  box-sizing: border-box;
+}
+
+
+.all_in_one_container {
+  width: 100%;
+  max-width: 1142px; /* To ensure it does not stretch beyond a maximum */
+  padding: 0 10px; /* Add padding to prevent touching screen edges */
+  margin: 0 auto;
+}
+
+body {
+  background-color: #000;
+}
+
+.the_box {
+  display: flex;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  padding: 50px 0;
+  gap: 30px;
+}
+
+.per_confession_item {
+  flex-basis: calc(33.33333% - 30px);
+  margin: 0;
+  overflow: hidden;
+  border-radius: 28px;
+}
+
+.confession_share_a {
+  display: block;
+  padding: 30px 20px;
+  background-color: #121212;
+  overflow: hidden;
+  position: relative;
+  border-radius: 28px;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.3);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  max-width: 100%;
+  word-wrap: break-word; /* Prevent long text overflow */
+}
+
+
+
+.confession_share_a:hover {
+  transform: translateY(-5px);
+  box-shadow: 0px 8px 15px rgba(0, 0, 0, 0.5);
+  text-decoration: none;
+}
+
+.confession_acual_text {
+  min-height: 87px;
+  margin-bottom: 25px;
+  font-weight: bold;
+  font-size: 30px;
+  color: #fff;
+  position: relative;
+  z-index: 2;
+}
+
+.confessed_date_box {
+  font-size: 18px;
+  color: #fff;
+  z-index: 2;
+  position: relative;
+}
+
+.confessed_date_time {
+  font-weight: bold;
+  color: #f9b234;
+  transition: color 0.5s ease;
+}
+
+.confession_card_bg {
+  height: 128px;
+  width: 128px;
+  background-color: rgba(249, 178, 52, 0.7);
+  position: absolute;
+  top: -75px;
+  right: -75px;
+  border-radius: 50%;
+  transition: all 0.5s ease;
+}
+
+.confession_share_a:hover .confession_card_bg {
+  transform: scale(10);
+}
+
+.per_confession_item:nth-child(2n) .confession_card_bg {
+  background-color: rgba(62, 205, 94, 0.7);
+}
+
+.per_confession_item:nth-child(3n) .confession_card_bg {
+  background-color: rgba(228, 64, 2, 0.7);
+}
+
+.per_confession_item:nth-child(4n) .confession_card_bg {
+  background-color: rgba(149, 42, 255, 0.7);
+}
+
+.per_confession_item:nth-child(5n) .confession_card_bg {
+  background-color: rgba(205, 62, 148, 0.7);
+}
+
+.per_confession_item:nth-child(6n) .confession_card_bg {
+  background-color: rgba(76, 73, 234, 0.7);
+}
+
+@media only screen and (max-width: 979px) {
+  .per_confession_item {
+    flex-basis: calc(50% - 30px);
+  }
+
+  .confession_acual_text {
+    font-size: 24px;
+  }
+}
+
+@media only screen and (max-width: 639px) {
+  .per_confession_item {
+    flex-basis: calc(100% - 20px); /* Adjust to leave space for gaps */
+    margin: 10px; /* Prevent edge overflow */
+  }
+
+  .confession_acual_text {
+    min-height: 72px;
+    line-height: 1.2;
+    font-size: 24px;
+  }
+
+  .confession_share_a {
+    padding: 20px 10px;
+  }
+
+  .confessed_date_box {
+    font-size: 16px;
+  }
+}
+
+
+
+.filter_dropdown_container {
+  position: relative;
+  display: inline-block;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.filter_dropdown_button {
+  color: #fff;
+  padding: 10px 16px;
+  border: none;
+  border-radius: 20px;
+  font-weight: bold;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition: color 0.3s ease;
+  background: none;
+}
+
+.filter_dropdown_button:hover {
+  color: #f9b234;
+}
+
+.filter_icon {
+  width: 20px;
+  height: 20px;
+}
+
+.filter_dropdown_menu {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  width: 200px;
+  background-color: #333;
+  border-radius: 10px;
+  box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2);
+  z-index: 1000;
+  overflow: hidden;
+}
+
+.filter_option {
+  padding: 10px 16px;
+  color: #fff;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.filter_option:hover {
+  background-color: #f9b234;
+}
+
+.filter_option.active {
+  background-color: #f9b234;
+}
+
+.share_button {
+  margin-top: 10px;
+  padding: 10px 16px;
+  background-color: #f9b234;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.share_button:hover {
+  background-color: #d9901a;
+}
